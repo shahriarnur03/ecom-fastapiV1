@@ -32,5 +32,6 @@ class CartResponse(BaseModel):
     user_id: int
     items: list[CartItemResponse]
     total_items: int
-    total_price: Decimal
+    total_price: 
+    
     
