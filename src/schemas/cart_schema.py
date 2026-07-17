@@ -33,3 +33,4 @@ class CartResponse(BaseModel):
     items: list[CartItemResponse]
     total_items: int
     total_price: Decimal
+    
